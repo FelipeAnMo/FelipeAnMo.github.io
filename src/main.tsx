@@ -78,7 +78,7 @@ function App() {
       <section className="hero wrap" aria-labelledby="hero-title">
         <div className="hero-top"><span className="eyebrow">DESENVOLVEDOR BACKEND · PHP</span><span className="location">São Paulo, Brasil</span></div>
         <h1 id="hero-title">Felipe <span>Moretzsohn</span></h1>
-        <div className="hero-bottom"><p>Desenvolvedor de sistemas com foco em backend PHP<br className="desktop" /> e experiência em aplicações corporativas.</p><a className="button light" href="#projetos">Ver projetos</a></div>
+        <div className="hero-bottom"><p>Desenvolvedor de sistemas com foco em backend PHP<br className="desktop" /> e experiência em aplicações corporativas</p><a className="button light" href="#projetos">Ver projetos</a></div>
         <div className="tech-strip">
           <span>TECNOLOGIAS</span>
           <div className="tech-viewport"><div className="tech-track" ref={trackRef}
