@@ -97,7 +97,7 @@ function App() {
             onLostPointerCapture={() => { drag.current = null; }}
           >
             {["PHP", "MySQL", "JavaScript", "Git", "Linux", "APIs REST", "Docker", "jQuery"].map((tech, index) => (
-              <span key={tech} className="tech-item">{index > 0 && <i aria-hidden="true">✳</i>}{tech}</span>
+              <span key={tech} className="tech-item">{index > 0 && <i aria-hidden="true" className="tech-separator"><span className="desktop">✳︎</span><span className="mobile-separator">·</span></i>}{tech}</span>
             ))}
           </div>
           <button
@@ -159,12 +159,13 @@ function App() {
 
       <section id="contato" className="contact wrap"><h2>Contato</h2><div className="contact-links"><a className="button light" href="mailto:felipe.moretzsohn@gmail.com">Enviar e-mail</a><a className="contact-link" href="https://www.linkedin.com/in/felipe-andrade-moretzsohn-aa6129251/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a className="contact-link" href="https://github.com/FelipeAnMo" target="_blank" rel="noopener noreferrer">GitHub</a></div><a className="contact-email" href="mailto:felipe.moretzsohn@gmail.com">felipe.moretzsohn@gmail.com</a></section>
     </main>
-    <footer className="footer wrap"><a className="brand" href="#" aria-label="Felipe Moretzsohn — início">Felipe Moretz</a><span>Felipe Moretzsohn</span><a href="#conteudo">Voltar ao início</a></footer>
+    <footer className="footer wrap"><a className="brand" href="#" aria-label="Felipe Moretzsohn — início">Felipe Moretz</a><span className="footer-name">Felipe Moretzsohn</span><a href="#conteudo">Voltar ao início</a></footer>
     </>
   );
 }
 
 createRoot(document.getElementById("root")!).render(<App />);
+
 
 
 

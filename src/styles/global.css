@@ -155,3 +155,17 @@
   background: linear-gradient(270deg, transparent, #111 66%);
   text-align: left;
 }
+
+.mobile-separator {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .footer > .footer-name {
+    display: none;
+  }
+
+  .mobile-separator {
+    display: inline;
+  }
+}
