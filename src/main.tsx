@@ -69,7 +69,7 @@ function App() {
 
   return (
     <>
-      <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
     <header className="header wrap">
       <a className="brand" href="#" aria-label="Felipe Moretzsohn — início">Felipe Moretz</a>
       <nav aria-label="Navegação principal"><a href="#trajetoria">Trajetória</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
@@ -165,6 +165,7 @@ function App() {
 }
 
 createRoot(document.getElementById("root")!).render(<App />);
+
 
 
 
