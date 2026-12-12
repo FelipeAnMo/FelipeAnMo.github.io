@@ -153,6 +153,19 @@ function App() {
       <section id="projetos" className="projects wrap section">
         <div className="section-heading"><h2>Projetos</h2></div>
         <div className="project-grid">
+          <article className="project notes-project">
+            <div className="project-meta"><h3>Notes</h3></div>
+            <p>Aplicação web de anotações pessoais com conta privada, editor de texto rico, busca por título e organização por favoritos e cores.</p>
+            <p>Interface responsiva em português e inglês, com temas claro e escuro. O frontend em React consome endpoints JSON do CodeIgniter, com MySQL na hospedagem.</p>
+            <div className="tags">
+              {["PHP", "CodeIgniter", "MySQL", "React", "TypeScript", "Quill"].map(tech => (
+                <span key={tech}>{tech}</span>
+              ))}
+            </div>
+            <a className="notes-link" href="https://moretznotes.gt.tc/" target="_blank" rel="noopener noreferrer">
+              Abrir Notes
+            </a>
+          </article>
           <article className="project upcoming-projects project-visual"><h3>Mais projetos em breve</h3></article>
         </div>
       </section>
@@ -165,6 +178,7 @@ function App() {
 }
 
 createRoot(document.getElementById("root")!).render(<App />);
+
 
 
 
