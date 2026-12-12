@@ -155,7 +155,7 @@ function App() {
         <div className="project-grid">
           <article className="project notes-project">
             <div className="project-meta"><h3>Notes</h3></div>
-            <p>Aplicação web de anotações pessoais com conta privada, editor de texto rico, busca por título e organização por favoritos e cores.</p>
+            <p>Aplicação web de anotações pessoais com conta privada, editor de texto, busca por título e organização por favoritos e cores.</p>
             <p>Interface responsiva em português e inglês, com temas claro e escuro. O frontend em React consome endpoints JSON do CodeIgniter, com MySQL na hospedagem.</p>
             <div className="tags">
               {["PHP", "CodeIgniter", "MySQL", "React", "TypeScript", "Quill"].map(tech => (
